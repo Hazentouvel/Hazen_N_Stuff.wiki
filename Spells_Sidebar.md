@@ -1,11 +1,9 @@
-# Spells
+# Fire
 
-## Fire
+# Ice
 
-## Ice
+# Nature
 
-## Nature
+# Lightning
 
-## Lightning
-
-## 
+# 
