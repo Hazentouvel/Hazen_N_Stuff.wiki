@@ -1,4 +1,4 @@
-# Fire:
+# Fire
 - Brimstone Hellblast
 - Fiery Daggers
 - Cinderous Step
